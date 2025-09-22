@@ -1,5 +1,5 @@
 <?php
-require_once "mhs.php";
+require_once "mahasiswa.php";
 require_once "beasiswa.php";
 require_once "kelas.php";
 

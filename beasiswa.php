@@ -1,5 +1,5 @@
 <?php
-require_once "mhs.php";
+require_once "mahasiswa.php";
 
 class MhsBeasiswa extends mahasiswa{
     private $ipk, $jenisBeasiswa;
